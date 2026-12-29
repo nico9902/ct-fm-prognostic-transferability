@@ -1,0 +1,12 @@
+# Patient data, third-party models and results stay local
+/data/
+/external/
+/outputs/
+
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Tables and figures of the paper, kept local
+/reporting/

@@ -1,0 +1,12 @@
+# DINOv3 needs a newer transformers than Rad-JEPA-3D. Used only for the steps run with --model dinov3 on a GPU.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+transformers==4.57.1
+safetensors>=0.4
+einops>=0.8
+SimpleITK==2.4.1
+pandas==2.3.3
+scipy>=1.14
+scikit-learn>=1.4
+lifelines>=0.30,<1.0
+lightning>=2.4

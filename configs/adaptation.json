@@ -1,0 +1,4 @@
+{
+  "lora": {"rank": 8, "alpha": 16, "learning_rate": 1e-3, "weight_decay": 1e-4, "epochs": 20},
+  "partial": {"learning_rate": 1e-4, "weight_decay": 1e-4, "epochs": 20}
+}

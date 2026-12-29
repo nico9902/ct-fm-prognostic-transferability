@@ -1,0 +1,7 @@
+# Lung segmentation for the thorax crops (data_prep.*_preprocess).
+lungmask==0.2.20
+SimpleITK>=2.4
+pydicom>=3.0
+numpy
+pandas>=2.3
+scipy
